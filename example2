@@ -1,0 +1,15 @@
+"""
+by default print function start with new line
+but still python have escape sequence
+
+\n : for new line'
+\t : for tab
+\' : to display single quote
+\" : to display single quote
+\\ : to display single slash
+"""
+
+print("welcome to  \n python")
+print("this is my \"first python program\"")
+print("welcome to \' python programming\'")
+print('welcome to "python programming"')

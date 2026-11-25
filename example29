@@ -1,0 +1,26 @@
+"""
+pop (): by default remove last index position value
+
+syntax: l1.pop()
+
+"""
+
+l1 = [12,5451,45,55,556,655]
+print(l1)
+
+l1.pop()
+print(l1)
+
+"""
+when we want to remive specific element from specific from index position
+
+pop(index)
+
+syntax : l1.pop(index)
+"""
+
+l2 = [45,55,22,200,2245,225]
+print(12)
+
+l2.pop(4)
+print(l2)

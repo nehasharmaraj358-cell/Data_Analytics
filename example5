@@ -1,0 +1,6 @@
+subject = "python"
+score = 89
+ # three ways to print subject and score.
+print("your subject is ",subject," and your score is ", score)
+print("ypur subject is "+subject+"and your score is ", score)
+print(f"your subject is{subject} and your score is {score}")

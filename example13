@@ -1,0 +1,14 @@
+num1 = int(input("enter a num1:"))
+num2 = int(input("enter a num2:"))
+num3 = int(input("enter a num3:"))
+
+if num1>num2 :   # print biggest number
+    if num1 > num3 :
+        print("number 1 is biggest number")
+    else:
+        print("number 3 is biggest number")
+else:
+    if num2 > num3:
+        print("number 2 is biggest number")
+    else:
+        print("number 3 is biggest number")

@@ -1,0 +1,9 @@
+url = "https://www.gmail.com"
+
+if url.startswith("https://") or url.startwith("http://"):
+ if url.endswith(".com") or url.endswith(".co"):
+  print("valid url")
+ else:
+  ("invalid ul")
+else:
+ print("invalid url")

@@ -1,0 +1,24 @@
+"""
+elif statment : for multiple conditions
+
+syntax:
+
+if condition:
+ statment
+elif condition:
+ statement
+elif condition:
+ statment
+else:
+ statement
+ 
+"""
+
+num = int(input("enter a number: "))
+
+if num >= 10 and num <= 20:
+ print("number between 10 to 20")
+elif num >= 21 and num <= 30:
+ print("number between 21 t0 30")
+else:
+ print("number out of range")

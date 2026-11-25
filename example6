@@ -1,0 +1,14 @@
+"""
+Hello, My Name is____ and My Age is ___.
+My Subject is ____. ____is  my fav subject.
+
+my Score is ___.
+
+"""
+
+Name = "neha"
+Age = 22
+Subject = "Python"
+score = 89
+
+print(f"Hello, My Name is {Name} and My age is {Age}. My subject is {Subject} .`{Subject}is my fav subject.my Score is {score}")

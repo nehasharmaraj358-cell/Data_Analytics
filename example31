@@ -1,0 +1,12 @@
+l1 = ["java", "php", "flutter"]
+
+print(l1)
+
+l1.clear()
+
+print(l1)
+
+#del()
+
+del(l1)
+print(l1)

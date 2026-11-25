@@ -1,0 +1,12 @@
+"""
+print : print is an inbuilt functionn which is usedto represnt 
+  specific appropriate message on console screen.
+
+  there are 2 versions of python available
+  1. python 2
+  2. python 3
+
+python 2 print is a statemnt but in python 3 print is a function 
+  """
+print("hello")
+print("welcome to python")

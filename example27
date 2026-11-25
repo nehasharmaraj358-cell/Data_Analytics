@@ -1,0 +1,65 @@
+"""
+list which is represent by [] braces
+
+e.g. l1 = []
+"""
+
+l1 = []
+print([])
+
+l1 = ["python" , "java", 65,67,6.0, True , False ]
+
+"""
+list which is contain similar and dissimilar data elements 
+list index always starts from 0
+"""
+
+l1 = ["python", "java", "php", "flutter"]
+
+print(l1)
+
+for item in l1:
+    print(item)
+
+"""
+ there are three ways to add new elements in existing list
+
+ 1. append()
+ 2. extend()
+3. insert()
+
+=> append() : when we want to add new elements at the end of the list at the time we can use append() method.
+
+syntax: list.append(new_element)
+
+"""
+l1 =[]
+print([])
+
+l1.append(1001)
+l1.append(1002)
+print(l1)
+
+"""
+when we want to store multiple elements in existing list
+
+syntax : .extend([element1, elements2])
+
+"""
+
+l1 = [123,55,65,74]
+l1.extend([1001,102])
+print(l1)
+
+"""
+insert() : when we want to store new ekements at specific positions 
+
+syntax: .insert(indexposition, new_elememt)
+
+
+"""
+
+l1 =["python", "java", "android"]
+
+l1.insert(1, "ai-ml")
+print(l1)

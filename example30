@@ -1,0 +1,6 @@
+l1 =[12,45,25,66,55]
+
+index_value = l1.index(25)
+
+l1.pop(index_value)
+print(l1)

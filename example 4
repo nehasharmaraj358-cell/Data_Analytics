@@ -1,0 +1,13 @@
+marks = 85
+
+print(marks)
+print(id(marks))
+
+"""
+type() : which is used to check which type of value store in a variable
+"""
+
+print(type(marks))
+print(type("PYTHON"))
+print(type(True))
+print(type(45.85))
