@@ -30,6 +30,9 @@ there are 4 categories of functions
    def funname(parameter):
      return value
 
+4) function without parameter and function with return type:
+
+
 """
 
 def greeting(name): #agrument
