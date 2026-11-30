@@ -16,7 +16,7 @@ valid_userList = []
 
 def validName():
     for name in username_list:
-        if len(name) >4:
+        if len(name) > 4:
             valid_userList.append(name)
 
 validName()
@@ -29,5 +29,10 @@ def validName2(name):
     if len(name) >4:
         return name
 result  = list(filter(validName2, username_list))
+print(result)
+
+#with using lambda function and filter function
+
+result = list(filter(lambda name : len(name)> 4, username_list))
 print(result)
 
