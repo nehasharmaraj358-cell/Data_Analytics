@@ -20,7 +20,7 @@ syntax : l1.pop(index)
 """
 
 l2 = [45,55,22,200,2245,225]
-print(12)
+print(l2)
 
 l2.pop(4)
 print(l2)
