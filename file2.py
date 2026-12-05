@@ -1,0 +1,8 @@
+f = open("jump.py")
+print(f. readline())
+print(f. readline())
+print(f. readline())
+print(f. readline())
+print(f. readline())            
+print(f. readline())
+print(f. readline())
