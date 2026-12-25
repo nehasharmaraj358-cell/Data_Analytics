@@ -1,0 +1,179 @@
+oop : object oriented programming
+
+oop : mainly poerfull concept of any programming language
+
+1. class
+2. object
+3. inheritance
+4. encapsulation
+5. polymorphism
+6. abstraction
+7.aggregation
+
+
+------------------------------------------------------------------------------------.
+
+1> Class : class is a user defined data type.
+ class which is contain similar or dis-similar data elememts
+  and member function
+
+e.g.
+ whatsapp group : class
+ members : member variable
+ call, vc, send  : behaviour or functions methods
+ admin  : object
+
+ syntax:
+  class <classname>:
+     data member
+     member function
+
+
+2> object : object is an intance  of class using of object we can properties of class
+
+syntax:
+ 
+   classname obj
+   ------------------------------------
+
+
+
+
+ ------------------------
+ |  function vs methods |
+ --------------------------
+     function : function is a block of code that code are used agian and agian
+
+    function which is represnt by def keyword
+
+    - function are indpendent
+    - function declare outside the class
+
+    methods: methods are same like function which is contain code and represnt by def keyword.
+
+    - method are dependent on class
+    - method defined inside the class
+
+
+
+-----------------------------------------------------------
+
+    ..................................
+    |   __init__.py vs __init__()  : |
+     .................................
+
+
+    __init__.py : it is a blank file which is used to generate a paackage 
+   
+
+__init__(): method
+   this is similar like constructor
+   this methiod always invike automatically whenever we create a object of class
+
+__init__ is a special number function 
+which is always invoke whenever we creat object.
+
+
+
+-------------------------------------------------------------------------------------------
+              INHERITANCe
+          -------------------
+    one class derived properties  of another class its called inheritance.
+
+there are mainly 3 types of inheritance
+
+1) single level inheritance
+---------------------------
+        parent
+          |
+          v
+        child
+
+        A (base) (parent) (super)
+        |
+        v
+        B (derived) (child) (sub)
+
+    -> using of inheritance we can reduce our code
+    -> inheritance provide us reusability
+    -> we can save our development time.
+
+
+
+ 2) multi-level inheritance:
+ ----------------------------
+    class a  (parent , super , base)
+        |
+        v
+    class b  (intermediate)
+        |
+        v
+    class c  (child , sub, derived)
+
+
+
+ 3) multiple inheritance:
+--------------------------
+there are 2 parent class and 1 child class
+
+  parent1                      parent2
+     |                            |
+     ------------------------------
+                    |
+                    v 
+                  child
+
+ in real-world this concept is not working thats why 
+ java programming does not support mutliple inheritance.
+
+
+
+
+ ---------------------------------------------------------------------------------------------
+ ---------------------------------------------------------------------------------------------
+  5) polymorphism:
+
+       poly means many and morphism means form,
+       polymorphism word derived from greek work
+       one named has different different forms its called polymorphism
+
+       -> there are 2 types of polymorphism
+           1. method overloading
+           2. method overriding
+
+    
+    (1) method overloading:
+       -> when one class have same name methods with
+          different different arguments
+          its called method overloading
+    
+    (2) method overriding:
+       -> when parent and child both class have same name method its called
+        method overriding.
+    -----------------------------------------------------------------------
+    --------------------------------------------------------------------
+
+6) abstraction:
+
+    - abstraction is a most powerfull concept of oops
+
+    - abstract which is represent only few information 
+      not allocated background information
+    
+    - abstraction this is a concept which  only achieve by abstarct class and abstract methods
+      
+     -abstract class : a class which is contain abtract methods
+
+    - abtract method :  method without body definition means function name only declare without function definition
+
+
+--------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------
+
+6) Aggregation:
+  
+  aggregation which is provide us HAS - A relationship
+
+  inheritance provide us IS - A relationship
+
+  - aggregation means one or more class contain reference of another class

@@ -1,0 +1,14 @@
+whenever we write any code due to some certain situation code excutation interupt.
+ and terminate the excutation of flow its called exception.
+
+ to handle this kind of situation its called exception handling
+
+ in python using of try and except block we can handle exception.
+
+
+ syntax:
+
+ try:
+   error block
+ except:
+   exception handling block
