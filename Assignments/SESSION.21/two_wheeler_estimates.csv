@@ -1,0 +1,7 @@
+type,model,age_years,resale_estimate_inr
+Bike,Apache,2,129600
+Bike,Royal Enfield,4,118098
+Bike,Pulsar,5,70859
+Scooter,Honda Activa,3,68370
+Scooter,TVS Jupiter,4,67325
+Scooter,Suzuki Access,6,61464
