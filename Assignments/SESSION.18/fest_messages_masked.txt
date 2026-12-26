@@ -1,0 +1,15 @@
+Registration 1: Neha, email neha01@example.com, mobile XXXXXX3210, date 14/02/2026
+Registration 2: Priya, email priya02@example.com, mobile XXXXXX2109, date 15/02/2026
+Registration 3: Rahul, email rahul03@example.com, mobile XXXXXX1098, date 16/02/2026
+Registration 4: Nancy, email nancy04@example.com, mobile XXXXXX0987, date 17/02/2026
+Registration 5: Reena, email reena05@example.com, mobile XXXXXX1234, date 18/02/2026
+Registration 6: Amit, email amit06@example.com, mobile XXXXXX1239, date 19/02/2026
+Registration 7: Riya, email riya07@example.com, mobile XXXXXX1238, date 20/02/2026
+Registration 8: Karan, email karan08@example.com, mobile XXXXXX1237, date 21/02/2026
+Registration 9: Meera, email meera09@example.com, mobile XXXXXX2340, date 22/02/2026
+Registration 10: Jay, email jay10@example.com, mobile XXXXXX2349, date 23/02/2026
+Registration 11: Pooja, email pooja11@example.com, mobile XXXXXX2348, date 24/02/2026
+Registration 12: Ravi, email ravi12@example.com, mobile XXXXXX2347, date 25/02/2026
+Registration 13: Tina, email tina@@example.com, mobile XXXXXX3451, date 26/02/2026
+Registration 14: Mohan, email mohan.example.com, mobile XXXXXX3456, date 27/02/2026
+Registration 15: Sita, email sita@.com, mobile XXXXXX3459, date 28/02/2026
